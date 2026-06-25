@@ -10,7 +10,7 @@ My work involves microcontroller firmware, sensor integration, communication pro
 * RTOS & Firmware Architecture: FreeRTOS, Zephyr, state machines, task-based design
 * Communication Protocols: UART, SPI, I2C, RS-485, Modbus, MQTT, BLE, LoRaWAN
 * Embedded Linux: Raspberry Pi, Linux networking, camera streaming, Python services
-* Hardware Integration: sensors, stepper motors, relays, encoders, debugging, bring-up
+* Hardware Integration: sensors, stepper motors, relays, encoders, hardware debugging, bring-up
 * Tools: STM32CubeMX, STM32CubeIDE, KiCad, Git, CMake, Python
 
 ## Featured Work
