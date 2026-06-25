@@ -19,7 +19,7 @@ My work involves microcontroller firmware, sensor integration, communication pro
 * Medical Area Gas Alarm System — STM32-based monitoring and alarm system with FreeRTOS, MQTT, Ethernet, bootloader, OTA, DMA, and sensor integration.
 * RF Sensor Frequency Analysis — DDS-based frequency generation and RF receiver data collection for industrial sensing.
 * Embedded Linux / Yocto Learning — Linux image and embedded system workflow practice.
-* Driver Development — LCD, UART/BMS, memory, motor, and peripheral driver projects.
+* Driver Development — LCD, UART/BMS, motor control, memory, and peripheral driver projects.
 
 ## Current Focus
 
