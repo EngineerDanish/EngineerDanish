@@ -1,0 +1,25 @@
+name: Claude Code Automation
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    types: [opened, synchronize, reopened]
+  issue_comment:
+    types: [created]
+
+jobs:
+  claude_agent:
+    runs-on: ubuntu-latest
+    steps:
+      # Step 1: Checks out your repository code so Claude can read it
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      # Step 2: The official Claude action from your screenshot
+      - name: Claude Code Action Official
+        uses: anthropics/claude-code-action@v1
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          # You will need to add an ANTHROPIC_API_KEY secret to your GitHub settings
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }} 
