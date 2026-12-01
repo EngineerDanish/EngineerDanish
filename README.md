@@ -1,30 +1,42 @@
-# Hi, I'm Danish Mehboob
+# Danish Mehboob
 
-I am an Embedded Systems Engineer focused on firmware development, IoT systems, embedded Linux, and connected hardware products.
+**Embedded Systems Engineer** · Rawalpindi / Islamabad, Pakistan
 
-My work involves microcontroller firmware, sensor integration, communication protocols, motor control, hardware debugging, and Raspberry Pi/Linux-based system integration.
+Five years of firmware development for industrial, medical and wireless products. My firmware runs in 41 hospital gas alarm panels and in LoRaWAN trackers deployed in the UAE. I work across the whole embedded side of a product: board bring-up and drivers, RTOS architecture, communication between boards, OTA and power optimisation.
 
-## Core Areas
+Portfolio with project case studies: **[portfolio.quazertek.com](https://portfolio.quazertek.com)**
 
-* Embedded Firmware: Embedded C/C++, STM32, ESP32, nRF52
-* RTOS & Firmware Architecture: FreeRTOS, Zephyr, state machines, task-based design
-* Communication Protocols: UART, SPI, I2C, RS-485, Modbus, MQTT, BLE, LoRaWAN
-* Embedded Linux: Raspberry Pi, Linux networking, camera streaming, Python services
-* Hardware Integration: sensors, stepper motors, relays, encoders, hardware debugging, bring-up
-* Tools: STM32CubeMX, STM32CubeIDE, KiCad, Git, CMake, Python
+## Core skills
 
-## Featured Work
+- **Languages:** Embedded C, Python
+- **Microcontrollers:** STM32 (F4, H7, WL), nRF52840, ESP32, ARM Cortex-M
+- **RTOS:** FreeRTOS, Zephyr (nRF Connect SDK), bare-metal
+- **Wired interfaces:** UART, SPI, I2C, RS-485, Ethernet (W5500, LwIP)
+- **Wireless:** LoRaWAN, BLE, MQTT / MQTTS
+- **Firmware:** custom bootloaders, OTA over HTTPS, DMA, state machines, low-power design
+- **Hardware:** KiCad, Altium, board bring-up and debugging
+- **Tools:** STM32CubeIDE, J-Link, Git, PyQt5
 
-* DFT Pipe Inspection Robot — multi-board embedded robotics system using Raspberry Pi, STM32, RS-485, stepper motor control, camera streaming, DFT gauge integration, and PyQt5 operator GUI.
-* Medical Area Gas Alarm System — STM32-based monitoring and alarm system with FreeRTOS, MQTT, Ethernet, bootloader, OTA, DMA, and sensor integration.
-* RF Sensor Frequency Analysis — DDS-based frequency generation and RF receiver data collection for industrial sensing.
-* Embedded Linux / Yocto Learning — Linux image and embedded system workflow practice.
-* Driver Development — LCD, UART/BMS, motor control, memory, and peripheral driver projects.
+## Selected work
 
-## Current Focus
+- **Area Gas Alarm System:** STM32 and FreeRTOS panels for hospital gas pipelines, with custom display and touch drivers, a bootloader with OTA over HTTPS, RS-485 and MQTTS. 41 units in service.
+- **Multiphase Flow Meter:** AD9910 DDS sweep bring-up and 16-bit ADC capture on an STM32H723, streamed over TCP with LwIP.
+- **Tissue Dispenser Usage Tracker:** low-power redesign of a coin-cell BLE device, projected battery life from about 10 to 22 months.
+- **DFT Pipe Inspection Robot:** three STM32 boards on RS-485, a Raspberry Pi controller and a PyQt5 operator station. [Case study](https://github.com/EngineerDanish/dft-pipe-inspection-robot-case-study)
+- **Camel Tracking Device:** nRF52840 GNSS tracker on LoRaWAN, with packet design to fit the gateway's airtime limit.
 
-Currently working on embedded robotics, firmware architecture, RS-485 multi-board communication, Raspberry Pi integration, camera streaming, and industrial inspection systems.
+Full write-ups for each project are on the portfolio.
 
-## Connect
+## Public code
 
-* LinkedIn: https://www.linkedin.com/in/engineer-danish/
+- **[stm32f411-freertos-alarm](https://github.com/EngineerDanish/stm32f411-freertos-alarm):** reference implementation of the FreeRTOS task structure I use for alarm-monitoring firmware.
+
+## Currently
+
+MS Computer Engineering at NUST College of E&ME, focused on hardware accelerators and edge AI for embedded devices.
+
+## Contact
+
+- Portfolio: [portfolio.quazertek.com](https://portfolio.quazertek.com)
+- LinkedIn: [linkedin.com/in/engineer-danish](https://www.linkedin.com/in/engineer-danish/)
+- Email: DanishMehboobOfficial@gmail.com
