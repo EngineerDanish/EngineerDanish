@@ -30,6 +30,7 @@ Full write-ups for each project are on the portfolio.
 ## Public code
 
 - **[stm32f411-freertos-alarm](https://github.com/EngineerDanish/stm32f411-freertos-alarm):** reference implementation of the FreeRTOS task structure I use for alarm-monitoring firmware.
+- **[LCD_Driver_CS1621](https://github.com/EngineerDanish/LCD_Driver_CS1621):** bare-metal segment LCD driver and touch settings menu for a hybrid inverter panel (TM4C123, three CS1621 controllers), v1.0 with a planned v2 refactor.
 
 ## Currently
 
