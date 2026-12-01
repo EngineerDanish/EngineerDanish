@@ -37,6 +37,4 @@ MS Computer Engineering at NUST College of E&ME, focused on hardware accelerator
 
 ## Contact
 
-- Portfolio: [portfolio.quazertek.com](https://portfolio.quazertek.com)
-- LinkedIn: [linkedin.com/in/engineer-danish](https://www.linkedin.com/in/engineer-danish/)
 - Email: DanishMehboobOfficial@gmail.com
