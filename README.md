@@ -10,7 +10,7 @@ Portfolio with project case studies: **[portfolio.quazertek.com](https://portfol
 
 - **Languages:** Embedded C, Python
 - **Microcontrollers:** STM32 (F4, H7, WL), nRF52840, ESP32, ARM Cortex-M
-- **RTOS and execution:** FreeRTOS, bare-metal; Zephyr development experience using nRF Connect SDK
+- RTOS: FreeRTOS (production), Zephyr / nRF Connect SDK (development), bare-metal
 - **Wired interfaces:** UART, SPI, I2C, RS-485, Ethernet (W5500, LwIP)
 - **Wireless:** LoRaWAN, BLE, MQTT / MQTTS
 - **Firmware:** Custom bootloaders, OTA over HTTPS, DMA, state machines, low-power design
